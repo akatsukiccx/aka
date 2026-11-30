@@ -1,0 +1,18 @@
+{
+  "display_name": "公平骰",
+  "loading_order": 90,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "winmiu",
+  "version": "2.3.1",
+  "generate_interceptor": "FairDiceIndependentInterceptor",
+  "hooks": {
+    "activate": "onActivate",
+    "enable": "onEnable",
+    "disable": "onDisable"
+  },
+  "auto_update": true,
+  "homePage": "https://github.com/akatsukiccx/aka"
+}

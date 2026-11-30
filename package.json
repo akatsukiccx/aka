@@ -1,0 +1,9 @@
+{
+  "name": "fair-dice-sillytavern",
+  "version": "2.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/input.test.mjs tests/rules.test.mjs"
+  }
+}
